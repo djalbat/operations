@@ -1,10 +1,11 @@
 
 
-                      term  ::=  ( "𝘪𝘯𝘴𝘦𝘳𝘵" | "𝘥𝘦𝘭𝘦𝘵𝘦" )<NO_WHITESPACE>"(" ` argument "," argument ")"  (121)
+                      term  ::=  ( "𝘪𝘯𝘴𝘦𝘳𝘵" | "𝘥𝘦𝘭𝘦𝘵𝘦" ) ` <NO_WHITESPACE>"(" argument "," argument ")"  - OPERATIONS_INSERT_OR_DELETE
 
-                              |  argument<NO_WHITESPACE>"(" ` argument ")"                              (-50)
+                              |  argument<NO_WHITESPACE>"(" argument ")"                                 - OPERATIONS_COMPOSITION
 
-                              |  "𝘦𝘮𝘱𝘵𝘺"<NO_WHITESPACE>"("")"                                         
+                              |  "𝘦𝘮𝘱𝘵𝘺" ` <NO_WHITESPACE>"("")"                                         
 
                               ;
+
 
